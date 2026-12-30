@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KB MART — Modern Online Shopping & Direct WhatsApp Orders</title>
+    <meta name="description" content="Shop curated products at KB MART with transparent INR pricing, easy browsing, and instant order placement on WhatsApp with no online payment required." />
+    <meta property="og:title" content="KB MART — Modern Online Shopping & Direct WhatsApp Orders" />
+    <meta property="og:description" content="Shop curated products at KB MART with transparent INR pricing, easy browsing, and instant order placement on WhatsApp with no online payment required." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0A0A0B" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('kb_mart_theme_v1');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F1F5F9] text-[#0A0A0B] dark:bg-[#090D16] dark:text-[#F1F5F9] antialiased selection:bg-[#1D4ED8] selection:text-white transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
